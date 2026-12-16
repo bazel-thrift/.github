@@ -14,7 +14,7 @@ Modular, Bzlmod-native Bazel rules and tooling for **Apache Thrift** and **FBThr
 
 | Repository | Scope |
 | :--- | :--- |
-| [rules_thrift](https://github.com/bazel-thrift/rules_thrift) | Core `thrift_library` rules, C++ (`fbthrift` / Apache Thrift) rules, provider-agnostic Python rules, and Gazelle extension (`gazelle/`). |
+| [rules_thrift](https://github.com/bazel-thrift/rules_thrift) | Core `thrift_library` rules, C++ (`fbthrift` / Apache Thrift), provider-agnostic Python, and Gazelle extension (`gazelle/`). Additional languages (Java, Go, Rust, etc.) coming soon. |
 
 ## Contributing
 
